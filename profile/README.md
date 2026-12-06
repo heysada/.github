@@ -34,13 +34,15 @@ Then add the library you need: `HeysadaCore` `HeysadaSanad` `HeysadaNida` `Heysa
 **Flutter, web, Android and KMP**: the first registry releases are on the way. The source is here today.
 
 ```sh
-flutter pub add heysada_sanad          # pub.dev: `heysada_sanad` `heysada_nida` `heysada_athar` `heysada_rafiq`
-npm install @heysada/sanad             # npm: `@heysada/sanad` `@heysada/nida` `@heysada/athar` `@heysada/rafiq`
+flutter pub add heysada_sanad
+npm install @heysada/sanad
 ```
 
 ```kotlin
-implementation("com.heysada:sanad:0.1.0")   // Maven Central: `com.heysada:sanad` `com.heysada:nida` `com.heysada:athar` `com.heysada:rafiq`
+implementation("com.heysada:sanad:0.1.0")
 ```
+
+For another product, put its name in place of `sanad`: `nida`, `athar` or `rafiq`.
 
 ## Repositories
 
